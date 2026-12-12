@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+header
+{
+    background-color: rgb(165, 158, 140);
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+#hero {
+    background: linear-gradient(rgb(165, 158, 140), rgb(110, 110, 110), rgb(230, 230, 230))   ;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    gap: 60px;
+}
+
+header nav ul li{
+    padding: 8px 16px;
+    border-radius: 50px;
+}
+
+header nav ul li:hover{
+    background-color: rgb(138, 132, 116);
+}
+
+.cta1 {
+    background-color: rgb(76, 87, 96);
+    color: white;
+    padding: 8px;
+    width: 100px;
+    border: 0px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cta2 {
+    background-color: transparent;
+    padding: 8px;
+    width: 100px;
+    border: 2px solid rgb(76, 87, 96);
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.services-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
